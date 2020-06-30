@@ -35,7 +35,7 @@ The following is a brief list of the parts needed for a functional setup.
 
 ## Flight Arena & Peripherals    
 
-(See [[https://bitbucket.org/mreiser/panels-hardware/wiki/Arenas | Arenas Page ]] for assembly information)
+(See [Arenas Page](Arenas) for assembly information)
 
 1. [LED Display Panels](https://github.com/reiserlab/Panel-G3-Software/blob/master/resources/Green%20Panels%20BM-10288MD.pdf)
 1. Arena Boards  -  (needed)
