@@ -7,7 +7,7 @@ Files are available from the repository.
 What is new in PDC 3.0?
 
 - Xmega controller
-- 4 I^^2^^C busses
+- 4 I²C busses
 - improved ADC and DCA components
 
 # At a Glance
