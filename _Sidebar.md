@@ -2,4 +2,4 @@
 - [Controller](Controller)
 - [Arenas](Arenas)
 - [Troubleshooting](Troubleshooting)
-- [Panels software repository](https://github.com/reiserlab/Panel-G3-Software)
+- [Panel G3 software](https://github.com/reiserlab/Panel-G3-Software)
