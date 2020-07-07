@@ -1,8 +1,6 @@
 # Home
 
-These pages will document the hardware details of the updated controller project (PDC 3.0, released April 2011). The documentation for the older versions of the project is available [here](https://github.com/reiserlab/Panel-G3-Software/wiki/Old-Panels-Info).
-
-Files are available from the repository. 
+These pages document the hardware details of the controller project (PDC 3.0, released April 2011). The documentation for the version 2 of the project is archived [here](https://github.com/reiserlab/Panel-G3-Software/wiki/Old-Panels-Info).
 
 What is new in PDC 3.0?
 
