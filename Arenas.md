@@ -38,74 +38,46 @@ Our lab uses supplies from [Thorlabs](http://www.thorlabs.com/) to construct a h
 
 The assembled arena and remaining components must be properly connected using mainly BNC, USB and Serial Port connectors. When setting up the rest of the system, place all components in a user friendly arrangement (i.e. oscilloscope and analog camera output easily viewable). The following is a table, then diagram of connectivity. For more information on how each component works, see the “Flight Simulator User Guide”  by Frye, Reiser, and Dickinson or read the Panels documentation page.
 
-The following is a list of Components and connections in the format:
-Component   **Connection**	*Connection(s)*	 (i.e. the first line reads: the controller's ADCO is connected to the Wing beat analyzer's WBA input)
+The following is a list of Components and connections. For example, the first line reads: the controller's ADCO is connected to the Wing beat analyzer's WBA input
 
-Controller	**ADC0**	*WBA L*
-
-Controller	**ADC1**	*WBA R*
-
-Controller	**DAC0**	*Nidaq Input 3*
-
-Controller	**DAC1**        *Nidaq Input 4*
-
-Controller	**PC1	** *Serial Port to PC*
-
-Controller	**I2C	** *Serial Port to Arena*
-
-Nidaq 	**Analog Input 0** *Wingbeat Amplitude L*
-
-Nidaq	**Analog Input 1** *Wingbeat Amplitude R*
-
-Nidaq	**Analog Input 2** *WBA Frequency*
-
-Nidaq	**Analog Input 3** *Controller DAQ1*
-
-Nidaq	**Analog Input 4** *Controller DAQ2*
-
-Nidaq	**Analog Input 5** *Wingbeat Amplitude L-R*
-
-Nidaq	**Analog Input 6** *Analog Output 1*
-
-Nidaq	**USB Output** *PC*
-
-Nidaq	**Analog Output 1** *Analog Input 6*
-
-Wingbeat Analyzer	**WBA L** *Controller ADC0, Nidaq AI 0*
-
-Wingbeat Analyzer	**WBA R** *Controller ADC1, Nidaq AI 1*
-
-Wingbeat Analyzer	**Signal Out L** *Oscilloscope Ch 1, Speakers*
-
-Wingbeat Analyzer	**Signal Out R** *Oscilloscope Ch 2, Speakers*
-
-Wingbeat Analyzer	**WBA L-R**	Oscilloscope *Ch 3, Nidaq AI 5*
-
-Wingbeat Analyzer	**SYNC (-TTL)** *Oscilloscope Ext Trig*
-
-Wingbeat Analyzer	**LED Out** *IR LED on Flight Arena*
-
-Wingbeat Analyzer	**Photo detector** *Photo detector on Flight Arena*
-
-Wingbeat Analyzer	**Frequency** *Nidaq AI 2*
-
-Oscilloscope	**Channel 1** *WBA L*
-
-Oscilloscope	**Channel 2** *WBA R*
-
-Oscilloscope	**Channel 3** *WBA L-R*
-
-Oscilloscope	**Ext Trig** *WBA SYNC (-TTL)*
-
-Flight Arena	**Serial Port** *Controller I2C*
-
-Flight Arena	**Photodetector** *WBA Photodetector*
-
-Flight Arena	**LED** *WBA LED Out*
-
-PC	**USB** *Nidaq*
-
-PC	**Serial Port** *Controller PC1*
+| Component side A | Connection side A | Component side B  | Connection side B |
+| ---------------- | ----------------- | ----------------- | ----------------- |
+| Controller       | ADC0              | Wingbeat Analyzer | L                 |
+| Controller       | ADC1              | Wingbeat Analyzer | R                 |
+| Controller       | DAC0              | Nidaq             | Input 3           |
+| Controller       | DAC1              | Nidaq             | Input 4           |
+| Controller       | PC1               | Computer          | Serial Port       |
+| Controller       | I2C               | Arena             | Serial Port       |
+| Nidaq            | Analog Input 0    | Wingbeat Analyzer | Amplitude L       |
+| Nidaq            | Analog Input 1    | Wingbeat Analyzer | Amplitude R       |
+| Nidaq            | Analog Input 2    | Wingbeat Analyzer | Frequency         |
+| Nidaq            | Analog Input 3    | Controller        | DAQ1              |
+| Nidaq            | Analog Input 4    | Controller        | DAQ2              |
+| Nidaq            | Analog Input 5    | Wingbeat Analyzer | Amplitude L-R     |
+| Nidaq            | Analog Input 6    |                   | Analog Output 1   |
+| Nidaq            | USB Output        | Computer          | USB-Port          |
+| Nidaq            | Analog Output 1   |                   | Analog Input 6    |
+| Wingbeat Analyzer| L                 | Controller        | ADC0              |
+| Wingbeat Analyzer| L                 | Nidaq             | Analog Input 0    |
+| Wingbeat Analyzer| R                 | Controller        | ADC1              |
+| Wingbeat Analyzer| R                 | Nidaq             | Analog Input 1    |
+| Wingbeat Analyzer| Signal Out L + R  | Oscilloscope      | Ch 1 + Ch 2       |
+| Wingbeat Analyzer| Signal Out L + R  | Speakers          | L + R             |
+| Wingbeat Analyzer| L-R               | Oscilloscope      | Ch 3              |
+| Wingbeat Analyzer| L-R               | Nidaq             | Analog Input 5    |
+| Wingbeat Analyzer| SYNC (-TTL)       | Oscilloscope      | Ext Trig          |
+| Wingbeat Analyzer| LED Out           | Arena             | IR LED            |
+| Wingbeat Analyzer| Photo detector    | Arena             | Photo detector    |
+| Wingbeat Analyzer| Frequency         | Nidaq             | Analog Input 2    |
+| Oscilloscope     | Channel 1         | Wingbeat Analyzer | L                 |
+| Oscilloscope     | Channel 2         | Wingbeat Analyzer | R                 |
+| Oscilloscope     | Channel 3         | Wingbeat Analyzer | L-R               |
+| Oscilloscope     | Ext Trig          | Wingbeat Analyzer | SYNC (-TTL)       |
+| Arena            | Serial Port       | Controller        | I2C               |
+| Arena            | Photodetector     | Wingbeat Analyzer | Photodetector     |
+| Arena            | LED               | Wingbeat Analyzer | LED Out           |
+| Computer         | USB               | Nidaq             |                   |
+| Computer         | Serial Port       | Controller        | PC1               |
 
 # Power issues
 
