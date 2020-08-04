@@ -35,7 +35,7 @@ The following is a brief list of the parts needed for a functional setup.
 
 (See [Arenas Page](Arenas) for assembly information)
 
-1. [LED Display Panels](https://github.com/reiserlab/Panel-G3-Software/blob/master/resources/Green%20Panels%20BM-10288MD.pdf)
+1. [LED Display Panels](https://github.com/reiserlab/Panel-G3-Software/blob/master/assets/Green%20Panels%20BM-10288MD.pdf)
 1. Arena Boards  -  (needed)
 1. IR Sensor/Cover  - (needed)
 1. IR Diode - (needed)
