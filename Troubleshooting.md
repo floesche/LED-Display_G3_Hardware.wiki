@@ -1,6 +1,6 @@
 # Tips & Tricks
 
-The [Flight Arena User Guide](https://github.com/reiserlab/Panel-G3-Software/blob/master/resources/flight_simulator_user_guide3.doc) has many suggestions for proper technique.
+The [Flight Arena User Guide](https://github.com/reiserlab/Panel-G3-Software/blob/master/assets/flight_simulator_user_guide3.doc) has many suggestions for proper technique.
 
 Some common problems that come up are:
 
